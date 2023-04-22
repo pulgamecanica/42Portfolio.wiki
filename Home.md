@@ -23,3 +23,33 @@
 😖 And not so much to return all the Users who completed a project.
 
 That is, in this specific context.
+
+***
+
+I suggest you to visualize the DataBase divided in 5 parts:
+
+> 🔴 `Cursus`
+>
+> 🟢 `Skills`
+>
+> 🟦 `Projects`
+>
+> 🟡 `Users`
+>
+> 🟠 `CursusUsers`
+
+***
+> Cursus
+![42Portfolio-Cursus](https://user-images.githubusercontent.com/28810331/233805083-770c49fa-f4c9-4da6-a17c-f587164915f8.png)
+> Skills
+![42Portfolio-Skills](https://user-images.githubusercontent.com/28810331/233805088-8aa402a2-a141-4753-831d-04075dc67222.png)
+> Project
+![42Portfolio-Project](https://user-images.githubusercontent.com/28810331/233805087-11d2f137-2dd4-4188-bf78-5ed3b852ac97.png)
+> User
+![42Portfolio-User](https://user-images.githubusercontent.com/28810331/233805089-376381a7-48d7-4645-9f25-91c9194141b5.png)
+> CursusUser
+![42Portfolio-CursusUser](https://user-images.githubusercontent.com/28810331/233805085-8432322e-75a7-47d8-b5c2-3eb822e483da.png)
+
+***
+
+![42Portfolio-All](https://user-images.githubusercontent.com/28810331/233805023-43a7164e-49b7-405c-9933-529ca9c6388f.png)
