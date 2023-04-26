@@ -8,7 +8,9 @@ It is open source, and we still haven't decide a license.
 
 ***
 
-### When contributing, be sure to follow the rules and guidelines
+### How to contribute
+
+> When contributing, be sure to follow the rules and guidelines
 
 1️⃣ Fork the repo
 
@@ -52,6 +54,8 @@ If your PR has many lines of code changing, be sure to describe thoroughly all t
 We appreciate if you can include graphical material along with your posts, questions PR's GitHub allows you to Drag And Drop images.
 
 If there is anything hanging (ignored) one week or more, it will be archived. Be sure to keep track with your issues, PR's discussions.
+
+***
 
 ### Banning
 
