@@ -42,8 +42,9 @@ It is open source, and we still haven't decide a license.
 ### Reviewers guide: 📜 
 
 `git fetch origin pull/>PR#>/head:<your-branch-name>`
+Review and leave a nice comment, no GLTM stuff... 😡 
 
-### Rules / Guidelines
+### Rules / Guidelines 🦮 
 
 Remain courteous and polite to all members of the community
 
