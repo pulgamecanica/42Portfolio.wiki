@@ -90,14 +90,14 @@ Upon testing this you will see something like this on your screen:
 <details>
 <summary>Steps to test & reproduce the image bellow</summary>
 <br><hr>
-<h4> 1 - Visit the intra login url which will redirect to your callback, if you go to your intra account:  </h4>
+1 - Visit the intra login url which will redirect to your callback, if you go to your intra account:
 <hr>
-<h4> 2 - Settings --> API --> Choose your Api configuration --> on the bottom you can click **Try this url** </h4>
+2 - Settings --> API --> Choose your Api configuration --> on the bottom you can click **Try this url**
 <hr>
-<h4> 3 - IMG </h4>
+3 - IMG
 <img width="1393" alt="Screenshot 2023-04-29 at 23 39 30" src="https://user-images.githubusercontent.com/28810331/235326973-c477fd61-8cba-4c6d-8d29-e0ed1170c633.png">
 <hr>
-<h4> 4 - After authenticating you should be redirected to your callback and your callback should return the response as I share on the picture bellow. </h4>
+4 - After authenticating you should be redirected to your callback and your callback should return the response as I share on the picture bellow.
 <hr>
 <br>
 </details>
