@@ -1,6 +1,6 @@
 ![](https://img.shields.io/badge/Docker-eee?style=for-the-badge&logo=docker&logoColor=0db7ed)
 
-### About Docker...
+### About Docker... ℹ️ 
 
 At the moment we support two containers
 
@@ -22,7 +22,7 @@ There is currently two volumes, one for the django code and another one for the 
 
 ***
 
-### Something about environmentals
+### Something about environmentals ♻️ 
 
 The project has a **_.env.example_** file on the root, this file is a template for<br>
 the real **_.env_** file which you have to use in order to set up the secret variables.
@@ -48,7 +48,7 @@ the real **_.env_** file which you have to use in order to set up the secret var
 
 ***
 
-### Todos...
+### Todos... 📑 
 
 In the future, there should be 5 containers, the other three being:
 NGINX, React & Redis
