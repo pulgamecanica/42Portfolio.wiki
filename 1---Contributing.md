@@ -1,4 +1,4 @@
-### About contributing:
+### About contributing: 💁 
 
 You are more than welcome to contribute to this project.
 
@@ -8,7 +8,7 @@ It is open source, and we still haven't decide a license.
 
 ***
 
-### How to contribute
+### How to contribute ⁉️ 
 
 > When contributing, be sure to follow the rules and guidelines
 
@@ -39,7 +39,7 @@ It is open source, and we still haven't decide a license.
 
 ***
 
-### Reviewers guide:
+### Reviewers guide: 📜 
 
 `git fetch origin pull/>PR#>/head:<your-branch-name>`
 
@@ -61,7 +61,7 @@ If there is anything hanging (ignored) one week or more, it will be archived. Be
 
 ***
 
-### Banning
+### Banning 🚓 
 
 Anyone breaking the rues, or not following the guidelines will be notified with a first warning ⚠️ 
 
