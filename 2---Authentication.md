@@ -1,6 +1,6 @@
-# This page will describe how we handle authentication
+We will access the user data in a simple way, super manually, using requests library from python.
 
-First we will access the user data in a simple way, super manually, using requests library from python.
+[Requests library](https://github.com/psf/requests/tree/main)
 
 ***
 ## First Steps, Getting Started ℹ️ 
