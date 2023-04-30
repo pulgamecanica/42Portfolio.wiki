@@ -1,4 +1,4 @@
-## Welcome to the 42Portfolio wiki!
+## Welcome to the 42Portfolio wiki! 🏠 
 
 > This Documentation is relative to the REST API which we use for the project.
 >
@@ -8,7 +8,7 @@
 
 ***
 
-#### 📚 First and foremost the DataBase structure looks something like this:
+#### First and foremost the DataBase structure looks something like this: 📚
 
 <img width="1627" alt="Screenshot 2023-04-22 at 18 34 19" src="https://user-images.githubusercontent.com/28810331/233801109-3ff5f317-cbe6-4d33-be71-11f01dfc856c.png">
 
