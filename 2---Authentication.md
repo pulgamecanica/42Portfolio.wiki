@@ -42,7 +42,7 @@ It will be a good idea to later implement a method to login users.
 
 Bare in mind that we are not going to need to use the `authenticate` method from the **_django.contrib.auth_** module.
 
-The _42Api_ is in change of authenticating, as long as we get a code, we can exchange it with the _42Api_, and upon success we can assume that the user has in fact authenticated successfully using _42Api_, we then just need to `login` the user.
+The _42Api_ is in charge of authenticating, as long as we get a code, we can exchange it with the _42Api_, and upon success we can assume that the user has in fact authenticated successfully using _42Api_, we then just need to `login` the user.
 
 ***
 
