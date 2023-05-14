@@ -18,7 +18,7 @@ The **backend** container holds the python image where Django is running.<br>
 The **db** container uses _postgres_ image to support our PostgreSQL database.<br>
 
 We currently configured a network for the DB so containers can talk to each other.<br>
-There is currently two volumes, one for the django code and another one for the DataBase.<br>
+There is currently two volumes, one for the Django code and another one for the DataBase.<br>
 
 ***
 
@@ -36,6 +36,8 @@ the real **_.env_** file which you have to use in order to set up the secret var
 `BACKEND_PORT=` ▶️ this is the port where you want to broadcast the api
 
 `POSTGRES_HOST_PORT=` ▶️ this is the port where your db will be bind and broadcasted
+
+`FRONTEND_PORT=` ▶️ this is the port where your react server will start on development
 
 > ℹ️ 💡 The Django settings.py file will contain the configuration for the db.
 
@@ -59,3 +61,19 @@ NGINX, React & Redis
 
 ***
  
+### Tips 🆘 
+
+docker compose up --build (Force Image build)
+
+docker compose up -d (normal start detached mode)
+
+docker compose down (normal shutdown)
+
+docker ps (see images & containers)
+
+docker container ls -a (see all containers)
+
+docker volume ls (see volumes)
+
+docker inspect <Container> (see full json from a container)
+
