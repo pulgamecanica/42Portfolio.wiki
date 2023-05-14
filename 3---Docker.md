@@ -63,6 +63,7 @@ NGINX, React & Redis
  
 ### Tips 🆘 
 
+```bash
 docker compose up --build (Force Image build)
 
 docker compose up -d (normal start detached mode)
@@ -76,4 +77,4 @@ docker container ls -a (see all containers)
 docker volume ls (see volumes)
 
 docker inspect <Container> (see full json from a container)
-
+```
