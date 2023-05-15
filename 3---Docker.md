@@ -2,7 +2,7 @@
 
 ### About Docker... ℹ️ 
 
-At the moment we support two containers
+At the moment we support three containers
 
 ***
 
@@ -11,14 +11,16 @@ At the moment we support two containers
 >
 > Docker DB
 >
-
+> React (NodeJS)
+>
 ***
 
 The **backend** container holds the python image where Django is running.<br>
 The **db** container uses _postgres_ image to support our PostgreSQL database.<br>
+The **react** container uses _node:alpine_ image to support our Node server.<br>
 
 We currently configured a network for the DB so containers can talk to each other.<br>
-There is currently two volumes, one for the Django code and another one for the DataBase.<br>
+There is currently tree volumes, one for the Django code another one for react and another one for the DataBase.<br>
 
 ***
 
@@ -53,10 +55,9 @@ the real **_.env_** file which you have to use in order to set up the secret var
 ### Todos... 📑 
 
 In the future, there should be 5 containers, the other three being:
-NGINX, React & Redis
+NGINX & Redis
 
 - We plan to configure a webserver with NGINX to host the production application.
-- The React container should hold the production code which will be setup for prod.
 - The Redis DB will be used for cache.
 
 ***
