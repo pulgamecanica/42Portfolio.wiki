@@ -3032,6 +3032,7 @@ It could also contain the amount of elements it updates at each call "per_page".
 
 Also we could add the rate for the cron job, this is how "often" it gets updated, daily, weekly, hourly; etc.
 
+And we could also have another table OneToMany for updates. This would be a table which will keep track of all our update attempts and will let us know it that update was successful or if it failed.
 
 ### Updating users
 
