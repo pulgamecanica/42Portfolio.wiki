@@ -64,7 +64,7 @@ If there is anything hanging (ignored) one week or more, it will be archived. Be
 
 ### Banning 🚓 
 
-Anyone breaking the rues, or not following the guidelines will be notified with a first warning ⚠️ 
+Anyone breaking the rules, or not following the guidelines will be notified with a first warning ⚠️ 
 
 The moderators will decide if the violation deserves any kind of banning,
 
