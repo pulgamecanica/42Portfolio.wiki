@@ -35,11 +35,19 @@ the real **_.env_** file which you have to use in order to set up the secret var
 
 `POSTGRES_PASSWORD=` ▶️ this is the password of the admin user [avoid "password" "admin123" "qwerty"]
 
-`BACKEND_PORT=` ▶️ this is the port where you want to broadcast the api
-
 `POSTGRES_HOST_PORT=` ▶️ this is the port where your db will be bind and broadcasted
 
+`POSTGRES_DATA_PATH=/var/lib/postgresql/data` ▶️ this is where we store the data on the PostgreSQL container
+
+`BACKEND_PORT=` ▶️ this is the port where you want to broadcast the api
+
 `FRONTEND_PORT=` ▶️ this is the port where your react server will start on development
+
+`INTRA_SECRET=` ▶️ this is the 42API secret, you can get it on intra api settings
+
+`INTRA_UID=` ▶️ this is the 42API UID, you can get it on intra api settings
+
+`INTRA_REDIRECT=` ▶️ this is the 42API redirect, it should be: `http://localhost:$(BACKEND_PORT)/api/auth/callback_intra` make sure the port matches on the intra
 
 > ℹ️ 💡 The Django settings.py file will contain the configuration for the db.
 
